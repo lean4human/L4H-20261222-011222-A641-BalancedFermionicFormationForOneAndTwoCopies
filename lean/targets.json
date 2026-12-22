@@ -12,22 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "written-result",
-      "state": "preparing",
-      "target_digest": "6fefd9f64a434d89339a926801002efee59784e6be261a73adfd7cec2675323e",
-      "source": {
-        "revision": "9623e82472d9430d0428f5077e3c9bcb88842104",
-        "path": "README.md",
-        "sha256": "d11cbbc94f155fbf432ccda5161fdb68cc93cf8a560d3423fa1cc05950df37ca",
-        "authors": [
-          "Farzin Salek",
-          "Amir-Reza Negari",
-          "Graeme Smith",
-          "Jens Eisert",
-          "Debbie Leung"
-        ],
-        "locator": "Supplement section S5, printed page S6, three-copy sentence, second exact value cited",
-        "prior_credit": "Salek, Negari, Smith, Eisert and Leung proved the one- and two-copy formulas. Adesso cites the two-copy formula and Gaussian optimality. The finite model reduces both parity roofs to a scalar moment optimization."
-      },
       "reading": {
         "en": {
           "statement": "For $0\\le s\\le1$, both roofs for one copy are $h_2((1+\\sqrt{1-s^2})/2)$. Both roofs for two copies are $(1+s^2)h_2(s^2/(1+s^2))/2$, with $h_2$ the binary entropy in bits.",
@@ -39,7 +23,47 @@
           "title": "一份与两份有噪声平衡费米子对的精确形成纠缠",
           "value": "明确第三份拷贝出现差距所需的一份和两份拷贝精确结果。"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "The formula includes zero noise and full noise. The odd active block at the noiseless two-copy endpoint has zero weight, which keeps the formula finite.",
+        "correspondence": {
+          "conclusion": "For $0\\le s\\le1$, both roofs for one copy are $h_2((1+\\sqrt{1-s^2})/2)$. Both roofs for two copies are $(1+s^2)h_2(s^2/(1+s^2))/2$, with $h_2$ the binary entropy in bits.",
+          "correspondence": "The one-copy sectors have the same fixed moment. The two-copy sectors after spectator removal are weighted blocks with their respective fixed moments. Exact local operations and Gaussian occupation preparations identify the resulting expressions with both full roofs.",
+          "definitions": "In either active parity block use normalized pairs of complex amplitudes with a fixed mean real off-diagonal moment. A swap average realizes the desired matrix and preserves entropy. Every such pure definite-parity two-mode state is Gaussian.",
+          "hypotheses": "Use the fermionic product $\\rho_m(s)=\\tau_s^{\\otimes m}$, where $\\tau_s=(I-is\\gamma_2\\gamma_3)/4$ and $0\\le s\\le1$. Group Alice's modes before Bob's modes with the signs forced by the canonical anticommutation relations. The physical roof $E_F$ minimizes the average base-two von Neumann entropy of Alice's marginal over pure branches of definite total parity. The Gaussian roof $G_F$ also requires all branches to be pure fermionic Gaussian states.",
+          "reviewer": "site-review-78DUX1DOstKKvPI7ACX-q3BW0kkTQcqqhp6-xii5kQg",
+          "scope": "The selected three-copy argument on the physical bipartite cut, with the cited smaller-copy prerequisite.",
+          "source_statement": "For $0\\le s\\le1$, both roofs for one copy are $h_2((1+\\sqrt{1-s^2})/2)$. Both roofs for two copies are $(1+s^2)h_2(s^2/(1+s^2))/2$, with $h_2$ the binary entropy in bits."
+        },
+        "dependencies": "The fixed Adesso and Salek editions give the CAR and parity conventions. The Lean file imports Mathlib.",
+        "domains": "Complex finite amplitudes and real ensemble weights. Natural finite ensemble sizes.",
+        "evidence": {
+          "audit_sha256": "6956bbc50a908b38162ef19c95ab6e1dfa3a2f154425e59b8218c7e3352c4b38",
+          "owner_pull_request": 1,
+          "proposal_sha256": "b5b90ccceb13b24aae94fe857e33d087183ef9111653cbc1c70fce057074769e"
+        },
+        "nonvacuity": "Real amplitude pairs and their swaps give explicit finite optimal ensembles in each block.",
+        "preparer": "site-publication-9623e82472d9430d0428f5077e3c9bcb88842104",
+        "reviewer": "site-review-78DUX1DOstKKvPI7ACX-q3BW0kkTQcqqhp6-xii5kQg",
+        "source_sha256": "d11cbbc94f155fbf432ccda5161fdb68cc93cf8a560d3423fa1cc05950df37ca",
+        "target_digest": "6fefd9f64a434d89339a926801002efee59784e6be261a73adfd7cec2675323e"
+      },
+      "source": {
+        "authors": [
+          "Farzin Salek",
+          "Amir-Reza Negari",
+          "Graeme Smith",
+          "Jens Eisert",
+          "Debbie Leung"
+        ],
+        "locator": "Supplement section S5, printed page S6, three-copy sentence, second exact value cited",
+        "path": "README.md",
+        "prior_credit": "Salek, Negari, Smith, Eisert and Leung proved the one- and two-copy formulas. Adesso cites the two-copy formula and Gaussian optimality. The finite model reduces both parity roofs to a scalar moment optimization.",
+        "revision": "9623e82472d9430d0428f5077e3c9bcb88842104",
+        "sha256": "d11cbbc94f155fbf432ccda5161fdb68cc93cf8a560d3423fa1cc05950df37ca"
+      },
+      "state": "ready",
+      "target_digest": "6fefd9f64a434d89339a926801002efee59784e6be261a73adfd7cec2675323e"
     }
   }
 }
