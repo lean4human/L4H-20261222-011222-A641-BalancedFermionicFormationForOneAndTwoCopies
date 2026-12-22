@@ -9,5 +9,37 @@
   "harness_revision": "1380b21ebd6fb5b4bdfead5e585487f932178f23",
   "repository": "lean4human/L4H-20261222-011222-A641-BalancedFermionicFormationForOneAndTwoCopies",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "state": "preparing",
+      "target_digest": "6fefd9f64a434d89339a926801002efee59784e6be261a73adfd7cec2675323e",
+      "source": {
+        "revision": "9623e82472d9430d0428f5077e3c9bcb88842104",
+        "path": "README.md",
+        "sha256": "d11cbbc94f155fbf432ccda5161fdb68cc93cf8a560d3423fa1cc05950df37ca",
+        "authors": [
+          "Farzin Salek",
+          "Amir-Reza Negari",
+          "Graeme Smith",
+          "Jens Eisert",
+          "Debbie Leung"
+        ],
+        "locator": "Supplement section S5, printed page S6, three-copy sentence, second exact value cited",
+        "prior_credit": "Salek, Negari, Smith, Eisert and Leung proved the one- and two-copy formulas. Adesso cites the two-copy formula and Gaussian optimality. The finite model reduces both parity roofs to a scalar moment optimization."
+      },
+      "reading": {
+        "en": {
+          "statement": "For $0\\le s\\le1$, both roofs for one copy are $h_2((1+\\sqrt{1-s^2})/2)$. Both roofs for two copies are $(1+s^2)h_2(s^2/(1+s^2))/2$, with $h_2$ the binary entropy in bits.",
+          "title": "Exact formation entanglement for one and two noisy balanced fermion pairs",
+          "value": "The printed two-copy value and the preceding statement of Gaussian optimality follow from the exact one- and two-copy formulas of Salek and colleagues. The one-copy formula is included as the prerequisite for the minimum copy count."
+        },
+        "zh": {
+          "statement": "对 $0\\le s\\le1$，一份拷贝的两个凸顶都等于 $h_2((1+\\sqrt{1-s^2})/2)$。两份拷贝的两个凸顶都等于 $(1+s^2)h_2(s^2/(1+s^2))/2$，其中 $h_2$ 是以比特计的二元熵。",
+          "title": "一份与两份有噪声平衡费米子对的精确形成纠缠",
+          "value": "明确第三份拷贝出现差距所需的一份和两份拷贝精确结果。"
+        }
+      }
+    }
+  }
 }
