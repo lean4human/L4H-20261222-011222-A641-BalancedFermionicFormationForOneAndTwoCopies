@@ -1,0 +1,25 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "At zero the two formulas vanish. At one the odd block has zero weight and the even block has entropy one bit.",
+      "clause": "balancedtwocopies",
+      "conclusion": "Substitution of the even moment gives the smaller binary argument s squared over one plus s squared by entropy symmetry. The odd moment is zero.",
+      "definitions": "For a unit amplitude pair the entropy is binary entropy. Averaging the swapped pair fixes the diagonal and cancels imaginary coherence while retaining the real moment and cost.",
+      "dependencies": "Salek et al. arXiv 2610.06758v1 page 11 Theorem III.6 and Appendix D equation D.2 give the active state, the parity decomposition and both identities.",
+      "hypotheses": "In each active two-mode parity block all unit vectors are Gaussian. The two-copy block weights are one plus or minus the squared parameter divided by two.",
+      "nonvacuity": "For every prescribed moment between zero and one a real unit pair can realize it by the double angle identity.",
+      "quantifiers": "Both identities quantify over the entire closed real unit interval.",
+      "scope_and_credit": "The two-copy formula occurs in S5. The one-copy prerequisite comes from the explicitly cited original source and is needed for the first-copy threshold.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "b5b90ccceb13b24aae94fe857e33d087183ef9111653cbc1c70fce057074769e",
+  "repository": "lean4human/L4H-20261222-011222-A641-BalancedFermionicFormationForOneAndTwoCopies",
+  "reviewer_operation": "site-review-78DUX1DOstKKvPI7ACX-q3BW0kkTQcqqhp6-xii5kQg",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "For a unit amplitude pair the entropy is binary entropy. Averaging the swapped pair fixes the diagonal and cancels imaginary coherence while retaining the real moment and cost. In each active two-mode parity block all unit vectors are Gaussian. The two-copy block weights are one plus or minus the squared parameter divided by two. Substitution of the even moment gives the smaller binary argument s squared over one plus s squared by entropy symmetry. The odd moment is zero. Salek et al. arXiv 2610.06758v1 page 11 Theorem III.6 and Appendix D equation D.2 give the active state, the parity decomposition and both identities.",
+  "source_digest": "d11cbbc94f155fbf432ccda5161fdb68cc93cf8a560d3423fa1cc05950df37ca",
+  "target_id": "proposition"
+}
